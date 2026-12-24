@@ -10,6 +10,14 @@
 
 A one-page A4 resume for security engineers, penetration testers and incident responders. A tinted credentials strip under the header puts certifications first, bullets lead with the risk reduced, and skills sit in four labelled groups. One sturdy sans in charcoal with a single copper accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for security engineers, penetration testers and incident responders.
+
+## Keywords
+
+Rampart resume template, Rampart resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
